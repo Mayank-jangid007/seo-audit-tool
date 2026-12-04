@@ -32,6 +32,12 @@ php artisan serve
 
 Open http://127.0.0.1:8000 and audit any site — try `https://xcalibur.digital`.
 
+## Live demo
+
+Try it here: **https://seo-audit-tool-zwvh.onrender.com**
+
+> **Note:** the demo runs on Render's free tier, which sleeps when idle — the first load can take about a minute while the server wakes up. After that, it is fast.
+
 ## Deploy
 
 A `Dockerfile` is included, so the app runs on any Docker host (Render, Railway, Fly.io, a VPS):
